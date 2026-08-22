@@ -1,4 +1,29 @@
-# Шаблон для проектов со стилизатором Ruff
+# Групповой проект: Кафффетерий
+
+## Комментарий к проекту от Тимура Бикмаева
+
+Кафффетерий - это **удобный сервис бронирования столиков в кафе**. Приложение позволяет клиентам быстро забронировать свободный столик в любимом кафе, а менеджерам - эффективнее организовывать работу заведения и управлять бронированиями.
+
+Работа была выполнена **в команде из 7 человек**. В ходе разработки я выполнил следующие задачи:
+
+* Написал модели [кафе](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/models/cafe.py) и [акций](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/models/action.py);
+* Оформил схемы для [кафе](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/schemas/cafe.py) и [акций](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/schemas/action.py);
+* Написал эндпоинты [кафе](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/api/endpoints/cafe.py) и [акций](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/api/endpoints/action.py);
+* Реализовал CRUD [кафе](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/crud/cafe.py) и [акций](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/crud/action.py);
+* Написал валидаторы для [кафе](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/api/validators/cafe.py) и [акций](https://github.com/TimurBikmaev/cafe_group_project/blob/main/src/app/api/validators/action.py);
+* Сделал рефакторинг кода на основе code review.
+
+Благодаря работе над проектом я **углубил свои знания в FastAPI** и получил **практический опыт разработки асинхронных приложений**. Также я научился **эффективнее разрабатывать проект в команде**:
+* Согласовывать решения; 
+* Распределять задачи; 
+* Исправлять ошибки, выявленные в code review; 
+* Учитывать изменения, которые вносят другие разработчики.
+
+### Используемый мною стек технологий
+Backend: **Python**, **FastAPI**, **Pydantic**, **PostgreSQL 17**, **SQLAlchemy**, **asyncpg**, **Alembic**.
+
+Ниже оригинальный README.md группового проекта.
+
 
 ## Основное
 
@@ -251,7 +276,7 @@ htpasswd ./.htpasswd admin
 
 [Софья Цейтлин](https://github.com/Tseitlin-Sofia) email: [<sofia.zeitlin@gmail.com>](mailto:sofia.zeitlin@gmail.com)
 
-[Тимур Бикмаев](https://github.com/TimurBikmaev) email: [<bikma2004@gmail.com>](mailto:bikma2004@gmail.com)
+[Тимур Бикмаев:](https://github.com/TimurBikmaev) Telegram: [<https://t.me/w_NeVeR_w>](mailto:bikma2004@gmail.com) и email: [<bikma2004@gmail.com>](mailto:bikma2004@gmail.com)
 
 [Буланов Евгений>](https://github.com/bulanische) email: [<hipstot@yandex.ru>](mailto:bulanische9@gmail.com)
 
