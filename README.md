@@ -20,7 +20,7 @@
 * Учитывать изменения, которые вносят другие разработчики.
 
 ### Используемый мною стек технологий
-Backend: **Python**, **FastAPI**, **Pydantic**, **PostgreSQL 17**, **SQLAlchemy**, **asyncpg**, **Alembic**.
+Backend: **Python**, **FastAPI**, **async/await**, **Pydantic**, **PostgreSQL 17**, **SQLAlchemy**, **asyncpg**, **Alembic**.
 
 Ниже оригинальный README.md группового проекта.
 
