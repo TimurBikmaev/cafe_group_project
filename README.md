@@ -22,6 +22,8 @@
 ### Используемый мною стек технологий
 Backend: **Python**, **FastAPI**, **async/await**, **Pydantic**, **PostgreSQL 17**, **SQLAlchemy**, **asyncpg**, **Alembic**.
 
+Style-check: **Ruff**.
+
 Ниже оригинальный README.md группового проекта.
 
 
